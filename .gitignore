@@ -1,0 +1,9 @@
+bot/bot.token*
+bot/opencode_server.env
+bot/clients.db*
+bot/telegram_*.log
+bot/telegram_offset.json
+bot/telegram_sessions.json
+bot/telegram_agent.lock
+__pycache__/
+*.pyc

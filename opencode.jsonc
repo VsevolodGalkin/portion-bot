@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "foodie",
+  "mcp": {
+    "foodfacts": {
+      "type": "remote",
+      "url": "http://127.0.0.1:18766/mcp",
+      "oauth": false,
+      "enabled": true
+    }
+  }
+}
