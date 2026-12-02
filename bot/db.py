@@ -98,11 +98,10 @@ def profile_block(uid):
              f"вес: {p['weight_kg'] or '—'} кг, цель: {p['goal'] or '—'}, "
              f"ограничения: {p['restrictions'] or '—'}, предпочтения: {p['preferences'] or '—'}, "
              f"стиль общения: {p['style'] or '—'}]",
-             "Полная память клиента — во внешней базе SQLite: /home/vsevolod/portion/bot/clients.db",
-             "Таблицы: clients (ключевой профиль), facts (все факты и события), diary (дневник питания), weights (вес по датам).",
-             "Работай с базой через shell: sqlite3 /home/vsevolod/portion/bot/clients.db \"SQL-запрос\".",
-             "Новые факты и записи дневника пиши в БАЗУ, а не в промпт. В промпт-блоке (clients) держи только ключевое, "
-             "обновляй его точечно и коротко, без каши."]
+             "Полная память клиента — во внешней базе через MCP-инструменты `clients_db_*`: "
+             "get_profile / get_facts / add_fact / update_profile / get_diary / add_diary / get_weights / add_weight.",
+             "Новые факты и записи дневника пиши через MCP в базу, а не в промпт. "
+             "В промпт-блоке держи только ключевое, обновляй точечно через clients_db_update_profile, без каши."]
     return "\n".join(lines)
 
 

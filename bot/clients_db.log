@@ -1,0 +1,5 @@
+2026-12-02 23:40:59 clients-db listening on 18770
+2026-12-02 23:42:57 clients-db listening on 18770
+2026-12-02 23:43:16 clients_db_add_fact {'user_id': 290032344, 'fact': 'любит гречку'}
+2026-12-02 23:43:31 clients-db listening on 18770
+2026-12-02 23:43:40 clients_db_add_fact {'user_id': 290032344, 'fact': 'любит гречку'}
